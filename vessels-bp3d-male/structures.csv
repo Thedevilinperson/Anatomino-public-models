@@ -1,28 +1,11 @@
 id,latin,source,source_object
 a-alveolaris-inferior.d,Arteria alveolaris inferior dextra,Z-Anatomy,Inferior alveolar artery.r+Mental branch of inferior alveolar artery.r+Mylohyoid branch of inferior alveolar artery.r
 a-alveolaris-inferior.s,Arteria alveolaris inferior sinistra,Z-Anatomy,Inferior alveolar artery.l+Mental branch of inferior alveolar artery.l+Mylohyoid branch of inferior alveolar artery.l
-a-alveolaris-superior-posterior.d,Arteria alveolaris superior posterior dextra,Z-Anatomy,Posterior superior alveolar artery.r
-a-alveolaris-superior-posterior.s,Arteria alveolaris superior posterior sinistra,Z-Anatomy,Posterior superior alveolar artery.l
-a-angularis.d,Arteria angularis dextra,Z-Anatomy,Angular artery.r
-a-angularis.s,Arteria angularis sinistra,Z-Anatomy,Angular artery.l
 a-appendicularis.m,Arteria appendicularis,Z-Anatomy,Appendicular artery
-a-arcuata.d,Arteria arcuata dextra,Z-Anatomy,Arcuate artery.r
-a-arcuata.s,Arteria arcuata sinistra,Z-Anatomy,Arcuate artery.l
-a-axillaris.d,Arteria axillaris dextra,Z-Anatomy,Axillary artery.r
-a-axillaris.s,Arteria axillaris sinistra,Z-Anatomy,Axillary artery.l
-a-basilaris.m,Arteria basilaris,Z-Anatomy,Basilar artery
-a-brachialis.d,Arteria brachialis dextra,Z-Anatomy,Brachial artery.r
-a-brachialis.s,Arteria brachialis sinistra,Z-Anatomy,Brachial artery.l
-a-buccalis.d,Arteria buccalis dextra,Z-Anatomy,Buccal artery.r
-a-buccalis.s,Arteria buccalis sinistra,Z-Anatomy,Buccal artery.l
 a-callosomarginalis.d,Arteria callosomarginalis dextra,Z-Anatomy,Callosomarginal artery.r+Frontal branches of callosomarginal artery.r
 a-callosomarginalis.s,Arteria callosomarginalis sinistra,Z-Anatomy,Callosomarginal artery.l+Frontal branches of callosomarginal artery.l
-a-carotis-externa.d,Arteria carotis externa dextra,Z-Anatomy,External carotid artery.r
-a-carotis-externa.s,Arteria carotis externa sinistra,Z-Anatomy,External carotid artery.l
 a-carotis-interna.d,Arteria carotis interna dextra,Z-Anatomy,Internal carotid artery.r
 a-carotis-interna.s,Arteria carotis interna sinistra,Z-Anatomy,Internal carotid artery.l
-a-cerebelli-inferior-anterior.d,Arteria inferior anterior cerebelli dextra,Z-Anatomy,Anterior inferior cerebellar artery.r
-a-cerebelli-inferior-anterior.s,Arteria inferior anterior cerebelli sinistra,Z-Anatomy,Anterior inferior cerebellar artery.l
 a-cerebelli-inferior-posterior.d,Arteria inferior posterior cerebelli dextra,Z-Anatomy,Posterior inferior cerebellar artery.r
 a-cerebelli-inferior-posterior.s,Arteria inferior posterior cerebelli sinistra,Z-Anatomy,Posterior inferior cerebellar artery.l
 a-cerebelli-superior.d,Arteria superior cerebelli dextra,Z-Anatomy,Superior cerebellar artery.r
@@ -33,51 +16,22 @@ a-cerebri-media.d,Arteria cerebri media dextra,Z-Anatomy,Anterior temporal branc
 a-cerebri-media.s,Arteria cerebri media sinistra,Z-Anatomy,Anterior temporal branch.l+Artery of central sulcus.l+Artery of precentral sulcus.l+Branch to angular gyrus.l+Distal lateral striate branches.l+Insular branches of middle cerebral artery (M2-segment).l+Lateral frontobasal artery.l+Middle cerebral artery (M1-segment).l+Middle cerebral artery (M3 segment).l+Parietal branches of middle cerebral artery.l+Postcentral arterial branch.l+Posterior parietal artery.l+Posterior temporal branch.l+Prefrontal artery.l+Proximal lateral striate branches.l+Temporal branches of middle cerebral artery.l+Temporo-occipital branch.l
 a-cerebri-posterior.d,Arteria cerebri posterior dextra,Z-Anatomy,Lateral occipital artery.r+Medial occipital artery.r+Parieto-occipital artery.r+Posterior cerebral artery.r
 a-cerebri-posterior.s,Arteria cerebri posterior sinistra,Z-Anatomy,Lateral occipital artery.l+Medial occipital artery.l+Parieto-occipital artery.l+Posterior cerebral artery.l
-a-cervicalis-profunda.d,Arteria cervicalis profunda dextra,Z-Anatomy,Deep cervical artery.r
-a-cervicalis-profunda.s,Arteria cervicalis profunda sinistra,Z-Anatomy,Deep cervical artery.l
-a-circumflexa-femoris-lateralis.d,Arteria circumflexa femoris lateralis dextra,Z-Anatomy,Lateral circumflex femoral artery.r
 a-circumflexa-femoris-lateralis.m,Arteria circumflexa femoris lateralis,Z-Anatomy,Descending branch of lateral circumflex femoral artery
 a-circumflexa-femoris-lateralis.s,Arteria circumflexa femoris lateralis sinistra,Z-Anatomy,Descending branch of lateral circumflex femoral artery.l+Lateral circumflex femoral artery.l
 a-circumflexa-femoris-medialis.d,Arteria circumflexa femoris medialis dextra,Z-Anatomy,Medial circumflex femoral artery.r
 a-circumflexa-femoris-medialis.s,Arteria circumflexa femoris medialis sinistra,Z-Anatomy,Medial circumflex femoral artery.l
-a-circumflexa-humeri-anterior.d,Arteria circumflexa humeri anterior dextra,Z-Anatomy,Anterior circumflex humeral artery.r
-a-circumflexa-humeri-anterior.s,Arteria circumflexa humeri anterior sinistra,Z-Anatomy,Anterior circumflex humeral artery.l
-a-circumflexa-humeri-posterior.d,Arteria circumflexa humeri posterior dextra,Z-Anatomy,Posterior circumflex humeral artery.r
-a-circumflexa-humeri-posterior.s,Arteria circumflexa humeri posterior sinistra,Z-Anatomy,Posterior circumflex humeral artery.l
-a-circumflexa-scapulae.d,Arteria circumflexa scapulae dextra,Z-Anatomy,Circumflex scapular artery.r
-a-circumflexa-scapulae.s,Arteria circumflexa scapulae sinistra,Z-Anatomy,Circumflex scapular artery.l
 a-colica-media.m,Arteria colica media,Z-Anatomy,Middle colic artery
-a-colica.d,Arteria colica dextra,Z-Anatomy,Right colic artery
-a-colica.s,Arteria colica sinistra,Z-Anatomy,Ascending branch of left colic artery+Descending branch of left colic artery+Left colic artery
 a-collateralis-media.d,Arteria collateralis media dextra,Z-Anatomy,Middle collateral artery.r
 a-collateralis-media.s,Arteria collateralis media sinistra,Z-Anatomy,Middle collateral artery.l
 a-collateralis-radialis.d,Arteria collateralis radialis dextra,Z-Anatomy,Radial collateral artery.r
 a-collateralis-radialis.s,Arteria collateralis radialis sinistra,Z-Anatomy,Radial collateral artery.l
-a-collateralis-ulnaris-inferior.d,Arteria collateralis ulnaris inferior dextra,Z-Anatomy,Inferior ulnar collateral artery.r
-a-collateralis-ulnaris-inferior.s,Arteria collateralis ulnaris inferior sinistra,Z-Anatomy,Inferior ulnar collateral artery.l
-a-collateralis-ulnaris-superior.d,Arteria collateralis ulnaris superior dextra,Z-Anatomy,Superior ulnar collateral artery.r
-a-collateralis-ulnaris-superior.s,Arteria collateralis ulnaris superior sinistra,Z-Anatomy,Superior ulnar collateral artery.l
-a-communicans-anterior.m,Arteria communicans anterior,Z-Anatomy,Anterior communicating artery
-a-communicans-posterior.d,Arteria communicans posterior dextra,Z-Anatomy,Posterior communicating artery.r
-a-communicans-posterior.s,Arteria communicans posterior sinistra,Z-Anatomy,Posterior communicating artery.l
-a-dorsalis-pedis.d,Arteria dorsalis pedis dextra,Z-Anatomy,Dorsalis pedis artery.r
-a-dorsalis-pedis.s,Arteria dorsalis pedis sinistra,Z-Anatomy,Dorsalis pedis artery.l
-a-dorsalis-penis.d,Arteria dorsalis penis dextra,Z-Anatomy,Dorsal artery of penis.r
-a-dorsalis-penis.s,Arteria dorsalis penis sinistra,Z-Anatomy,Dorsal artery of penis.l
 a-epigastrica-inferior.d,Arteria epigastrica inferior dextra,Z-Anatomy,Inferior epigastric artery.r
-a-epigastrica-inferior.s,Arteria epigastrica inferior sinistra,Z-Anatomy,Inferior epigastric artery.l
 a-epigastrica-superficialis.d,Arteria epigastrica superficialis dextra,Z-Anatomy,Superficial epigastric artery.r
 a-epigastrica-superficialis.s,Arteria epigastrica superficialis sinistra,Z-Anatomy,Superficial epigastric artery.l
-a-epigastrica-superior.d,Arteria epigastrica superior dextra,Z-Anatomy,Superior epigastric artery.r
-a-epigastrica-superior.s,Arteria epigastrica superior sinistra,Z-Anatomy,Superior epigastric artery.l
 a-ethmoidea-anterior.d,Arteria ethmoidea anterior dextra,Z-Anatomy,Anterior ethmoidal artery.r+Anterior septal branches of anterior ethmoidal artery.r
 a-ethmoidea-anterior.s,Arteria ethmoidea anterior sinistra,Z-Anatomy,Anterior ethmoidal artery.l+Anterior septal branches of anterior ethmoidal artery.l
 a-ethmoidea-posterior.d,Arteria ethmoidea posterior dextra,Z-Anatomy,Posterior ethmoidal artery.r+Septal branches of posterior ethmoidal artery.r
 a-ethmoidea-posterior.s,Arteria ethmoidea posterior sinistra,Z-Anatomy,Posterior ethmoidal artery.l+Septal branches of posterior ethmoidal artery.l
-a-facialis.d,Arteria facialis dextra,Z-Anatomy,Facial artery.r
-a-facialis.s,Arteria facialis sinistra,Z-Anatomy,Facial artery.l
-a-femoralis.d,Arteria femoralis dextra,Z-Anatomy,Femoral artery.r
-a-femoralis.s,Arteria femoralis sinistra,Z-Anatomy,Femoral artery.l
 a-fibularis.d,Arteria fibularis dextra,Z-Anatomy,Calcaneal branches of fibular artery.r+Fibular artery.r
 a-fibularis.s,Arteria fibularis sinistra,Z-Anatomy,Calcaneal branches of fibular artery.l+Fibular artery.l
 a-gastroduodenalis.m,Arteria gastroduodenalis,Z-Anatomy,Gastroduodenal artery
@@ -93,20 +47,12 @@ a-inferior-lateralis-genus.d,Arteria inferior lateralis genus dextra,Z-Anatomy,I
 a-inferior-lateralis-genus.s,Arteria inferior lateralis genus sinistra,Z-Anatomy,Inferior lateral genicular artery.l
 a-inferior-medialis-genus.d,Arteria inferior medialis genus dextra,Z-Anatomy,Inferior medial genicular artery.r
 a-inferior-medialis-genus.s,Arteria inferior medialis genus sinistra,Z-Anatomy,Inferior medial genicular artery.l
-a-infraorbitalis.d,Arteria infraorbitalis dextra,Z-Anatomy,Infra-orbital artery.r
-a-infraorbitalis.s,Arteria infraorbitalis sinistra,Z-Anatomy,Infra-orbital artery.l
 a-intercostalis-suprema.d,Arteria intercostalis suprema dextra,Z-Anatomy,First posterior intercostal artery.r+Second posterior intercostal artery.r+Supreme intercostal artery.r
 a-intercostalis-suprema.s,Arteria intercostalis suprema sinistra,Z-Anatomy,First posterior intercostal artery.l+Second posterior intercostal artery.l+Supreme intercostal artery.l
 a-interossea-communis.d,Arteria interossea communis dextra,Z-Anatomy,Common interosseous artery.r
 a-interossea-communis.s,Arteria interossea communis sinistra,Z-Anatomy,Common interosseous artery.l
 a-interossea-posterior.d,Arteria interossea posterior dextra,Z-Anatomy,Posterior interosseous artery.r+Recurrent interosseous artery.r
 a-interossea-posterior.s,Arteria interossea posterior sinistra,Z-Anatomy,Posterior interosseous artery.l+Recurrent interosseous artery.l
-a-labialis-inferior.d,Arteria labialis inferior dextra,Z-Anatomy,Inferior labial artery.r
-a-labialis-inferior.s,Arteria labialis inferior sinistra,Z-Anatomy,Inferior labial artery.l
-a-labialis-superior.d,Arteria labialis superior dextra,Z-Anatomy,Superior labial artery.r
-a-labialis-superior.s,Arteria labialis superior sinistra,Z-Anatomy,Superior labial artery.l
-a-lacrimalis.d,Arteria lacrimalis dextra,Z-Anatomy,Lacrimal artery.r
-a-lacrimalis.s,Arteria lacrimalis sinistra,Z-Anatomy,Lacrimal artery.l
 a-marginalis-coli.m,Arteria marginalis coli,Z-Anatomy,Marginal artery
 a-maxillaris.d,Arteria maxillaris dextra,Z-Anatomy,Maxillary artery.r
 a-maxillaris.s,Arteria maxillaris sinistra,Z-Anatomy,Maxillary artery.l
@@ -114,32 +60,15 @@ a-media-genus.d,Arteria media genus dextra,Z-Anatomy,Middle genicular artery.r
 a-media-genus.s,Arteria media genus sinistra,Z-Anatomy,Middle genicular artery.l
 a-meningea-media.d,Arteria meningea media dextra,Z-Anatomy,Accessory branch of middle meningeal artery.r+Middle meningeal artery.r
 a-meningea-media.s,Arteria meningea media sinistra,Z-Anatomy,Accessory branch of middle meningeal artery.l+Middle meningeal artery.l
-a-musculophrenica.d,Arteria musculophrenica dextra,Z-Anatomy,Musculophrenic artery.r
-a-musculophrenica.s,Arteria musculophrenica sinistra,Z-Anatomy,Musculophrenic artery.l
 a-obturatoria.d,Arteria obturatoria dextra,Z-Anatomy,Obturator artery.r
 a-obturatoria.s,Arteria obturatoria sinistra,Z-Anatomy,Obturator artery.l
-a-occipitalis.d,Arteria occipitalis dextra,Z-Anatomy,Occipital artery.r
-a-occipitalis.s,Arteria occipitalis sinistra,Z-Anatomy,Occipital artery.l
-a-ophthalmica.d,Arteria ophthalmica dextra,Z-Anatomy,Ophthalmic artery.r
-a-ophthalmica.s,Arteria ophthalmica sinistra,Z-Anatomy,Ophthalmic artery.l
-a-palatina-descendens.d,Arteria palatina descendens dextra,Z-Anatomy,Descending palatine artery.r+Greater palatine artery.r
-a-palatina-descendens.s,Arteria palatina descendens sinistra,Z-Anatomy,Descending palatine artery.l+Greater palatine artery.l
 a-pancreaticoduodenalis-inferior.m,Arteria pancreaticoduodenalis inferior,Z-Anatomy,Anterior inferior pancreaticoduodenal artery+Inferior pancreaticoduodenal artery
 a-pericallosa.d,Arteria pericallosa dextra,Z-Anatomy,Pericallosal artery.r
 a-pericallosa.s,Arteria pericallosa sinistra,Z-Anatomy,Pericallosal artery.l
 a-pharyngea-ascendens.d,Arteria pharyngea ascendens dextra,Z-Anatomy,Ascending pharyngeal artery.r
 a-pharyngea-ascendens.s,Arteria pharyngea ascendens sinistra,Z-Anatomy,Ascending pharyngeal artery.l
-a-phrenica-inferior.m,Arteria phrenica inferior,Z-Anatomy,Inferior phrenic artery
-a-plantaris-lateralis.d,Arteria plantaris lateralis dextra,Z-Anatomy,Lateral plantar artery.r
-a-plantaris-lateralis.s,Arteria plantaris lateralis sinistra,Z-Anatomy,Lateral plantar artery.l
 a-plantaris-medialis.d,Arteria plantaris medialis dextra,Z-Anatomy,Medial plantar artery.r+Superficial branch of medial plantar artery.r
 a-plantaris-medialis.s,Arteria plantaris medialis sinistra,Z-Anatomy,Medial plantar artery.l+Superficial branch of medial plantar artery.l
-a-plantaris-profunda.d,Arteria plantaris profunda dextra,Z-Anatomy,Deep plantar artery.r
-a-plantaris-profunda.s,Arteria plantaris profunda sinistra,Z-Anatomy,Deep plantar artery.l
-a-poplitea.d,Arteria poplitea dextra,Z-Anatomy,Popliteal artery.r
-a-poplitea.s,Arteria poplitea sinistra,Z-Anatomy,Popliteal artery.l
-a-profunda-brachii.d,Arteria profunda brachii dextra,Z-Anatomy,Deep brachial artery.r
-a-profunda-brachii.s,Arteria profunda brachii sinistra,Z-Anatomy,Deep brachial artery.l
 a-profunda-femoris.d,Arteria profunda femoris dextra,Z-Anatomy,Deep femoral artery.r
 a-profunda-femoris.s,Arteria profunda femoris sinistra,Z-Anatomy,Deep femoral artery.l
 a-profunda-penis.d,Arteria profunda penis dextra,Z-Anatomy,Deep artery of penis.r
@@ -152,44 +81,16 @@ a-rectalis-superior.m,Arteria rectalis superior,Z-Anatomy,Superior anorectal art
 a-sacralis-mediana.m,Arteria sacralis mediana,Z-Anatomy,Median sacral artery
 a-sphenopalatina.d,Arteria sphenopalatina dextra,Z-Anatomy,Posterior septal branches of sphenopalatine artery.r+Posterior lateral nasal branches of sphenopalatine artery..r
 a-sphenopalatina.s,Arteria sphenopalatina sinistra,Z-Anatomy,Posterior septal branches of sphenopalatine artery.l+Posterior lateral nasal branches of sphenopalatine artery..l
-a-spinalis-anterior.d,Arteria spinalis anterior dextra,Z-Anatomy,Anterior spinal artery.r
-a-spinalis-anterior.s,Arteria spinalis anterior sinistra,Z-Anatomy,Anterior spinal artery.l
-a-subcostalis.d,Arteria subcostalis dextra,Z-Anatomy,Subcostal artery.r
-a-subcostalis.s,Arteria subcostalis sinistra,Z-Anatomy,Subcostal artery.l
-a-submentalis.d,Arteria submentalis dextra,Z-Anatomy,Submental artery.r
-a-submentalis.s,Arteria submentalis sinistra,Z-Anatomy,Submental artery.l
-a-subscapularis.d,Arteria subscapularis dextra,Z-Anatomy,Subscapular artery.r
-a-subscapularis.s,Arteria subscapularis sinistra,Z-Anatomy,Subscapular artery.l
 a-superior-lateralis-genus.d,Arteria superior lateralis genus dextra,Z-Anatomy,Superior lateral genicular artery.r
 a-superior-lateralis-genus.s,Arteria superior lateralis genus sinistra,Z-Anatomy,Superior lateral genicular artery.l
 a-superior-medialis-genus.d,Arteria superior medialis genus dextra,Z-Anatomy,Superior medial genicular artery.r
 a-superior-medialis-genus.s,Arteria superior medialis genus sinistra,Z-Anatomy,Superior medial genicular artery.l
-a-supraorbitalis.d,Arteria supraorbitalis dextra,Z-Anatomy,Supra-orbital artery.r
-a-supraorbitalis.s,Arteria supraorbitalis sinistra,Z-Anatomy,Supra-orbital artery.l
 a-suprarenalis-inferior.d,Arteria suprarenalis inferior dextra,Z-Anatomy,Inferior suprarenal artery.r
 a-suprarenalis-inferior.s,Arteria suprarenalis inferior sinistra,Z-Anatomy,Inferior suprarenal artery.l
-a-suprascapularis.d,Arteria suprascapularis dextra,Z-Anatomy,Suprascapular artery.r
-a-suprascapularis.s,Arteria suprascapularis sinistra,Z-Anatomy,Suprascapular artery.l
-a-supratrochlearis.d,Arteria supratrochlearis dextra,Z-Anatomy,Supratrochlear artery.r
-a-supratrochlearis.s,Arteria supratrochlearis sinistra,Z-Anatomy,Supratrochlear artery.l
-a-tarsalis-lateralis.d,Arteria tarsalis lateralis dextra,Z-Anatomy,Lateral tarsal artery.r
-a-tarsalis-lateralis.s,Arteria tarsalis lateralis sinistra,Z-Anatomy,Lateral tarsal artery.l
 a-temporalis-superficialis.d,Arteria temporalis superficialis dextra,Z-Anatomy,Frontal branch of superficial temporal artery.r+Superficial temporal artery.r
 a-temporalis-superficialis.s,Arteria temporalis superficialis sinistra,Z-Anatomy,Frontal branch of superficial temporal artery.l+Superficial temporal artery.l
-a-testicularis.d,Arteria testicularis dextra,Z-Anatomy,Right testicular artery.r
-a-testicularis.s,Arteria testicularis sinistra,Z-Anatomy,Left testicular artery
-a-thoracica-interna.d,Arteria thoracica interna dextra,Z-Anatomy,Internal thoracic artery.r
-a-thoracica-interna.s,Arteria thoracica interna sinistra,Z-Anatomy,Internal thoracic artery.l
-a-thoracica-lateralis.d,Arteria thoracica lateralis dextra,Z-Anatomy,Lateral thoracic artery.r
-a-thoracica-lateralis.s,Arteria thoracica lateralis sinistra,Z-Anatomy,Lateral thoracic artery.l
 a-thoracoacromialis.d,Arteria thoracoacromialis dextra,Z-Anatomy,Pectoral branches of thoraco-acromial artery.r+Thoraco-acromial artery.r
 a-thoracoacromialis.s,Arteria thoracoacromialis sinistra,Z-Anatomy,Pectoral branches of thoraco-acromial artery.l+Thoraco-acromial artery.l
-a-thoracodorsalis.d,Arteria thoracodorsalis dextra,Z-Anatomy,Thoracodorsal artery.r
-a-thoracodorsalis.s,Arteria thoracodorsalis sinistra,Z-Anatomy,Thoracodorsal artery.l
-a-thyroidea-inferior.d,Arteria thyroidea inferior dextra,Z-Anatomy,Inferior thyroid artery.r
-a-thyroidea-inferior.s,Arteria thyroidea inferior sinistra,Z-Anatomy,Inferior thyroid artery.l
-a-tibialis-anterior.d,Arteria tibialis anterior dextra,Z-Anatomy,Anterior tibial artery.r
-a-tibialis-anterior.s,Arteria tibialis anterior sinistra,Z-Anatomy,Anterior tibial artery.l
 a-tibialis-posterior.d,Arteria tibialis posterior dextra,Z-Anatomy,Calcaneal branches of posterior tibial artery.r+Posterior tibial artery.r
 a-tibialis-posterior.s,Arteria tibialis posterior sinistra,Z-Anatomy,Calcaneal branches of posterior tibial artery.l+Posterior tibial artery.l
 a-transversa-cervicis.d,Arteria transversa cervicis dextra,Z-Anatomy,(Deep branch of transverse cervical artery).r+(Superficial branch of transverse cervical artery).r+Transverse cervical artery.r
@@ -198,12 +99,8 @@ a-transversa-faciei.d,Arteria transversa faciei dextra,Z-Anatomy,Transverse faci
 a-transversa-faciei.s,Arteria transversa faciei sinistra,Z-Anatomy,Transverse facial artery.l
 a-ulnaris.d,Arteria ulnaris dextra,Z-Anatomy,(Ulnar recurrent artery).r+Dorsal carpal branch of ulnar artery.r+Ulnar artery.r
 a-ulnaris.s,Arteria ulnaris sinistra,Z-Anatomy,(Ulnar recurrent artery).l+Dorsal carpal branch of ulnar artery.l+Ulnar artery.l
-a-vertebralis.d,Arteria vertebralis dextra,Z-Anatomy,Vertebral artery.r
-a-vertebralis.s,Arteria vertebralis sinistra,Z-Anatomy,Vertebral artery.l
 aa-digitales-dorsales-manus.d,Arteriae digitales dorsales manus dextrae,Z-Anatomy,Dorsal digital arteries of hand.r
 aa-digitales-dorsales-manus.s,Arteriae digitales dorsales manus sinistrae,Z-Anatomy,Dorsal digital arteries of hand.l
-aa-digitales-dorsales-pedis.d,Arteriae digitales dorsales pedis dextrae,Z-Anatomy,Dorsal digital arteries of foot.r
-aa-digitales-dorsales-pedis.s,Arteriae digitales dorsales pedis sinistrae,Z-Anatomy,Dorsal digital arteries of foot.l
 aa-digitales-palmares-communes.d,Arteriae digitales palmares communes dextrae,Z-Anatomy,Common palmar digital arteries.r
 aa-digitales-palmares-communes.s,Arteriae digitales palmares communes sinistrae,Z-Anatomy,Common palmar digital arteries.l
 aa-digitales-palmares-propriae.d,Arteriae digitales palmares propriae dextrae,Z-Anatomy,Proper palmar digital arteries.r
@@ -220,8 +117,6 @@ aa-lumbales.d,Arteriae lumbales dextrae,Z-Anatomy,Lumbar arteries.r
 aa-lumbales.s,Arteriae lumbales sinistrae,Z-Anatomy,Lumbar arteries.l
 aa-metacarpales-dorsales.d,Arteriae metacarpales dorsales dextrae,Z-Anatomy,Dorsal metacarpal arteries.r
 aa-metacarpales-dorsales.s,Arteriae metacarpales dorsales sinistrae,Z-Anatomy,Dorsal metacarpal arteries.l
-aa-metacarpales-palmares.d,Arteriae metacarpales palmares dextrae,Z-Anatomy,Palmar metacarpal arteries.r
-aa-metacarpales-palmares.s,Arteriae metacarpales palmares sinistrae,Z-Anatomy,Palmar metacarpal arteries.l
 aa-metatarsales-dorsales.d,Arteriae metatarsales dorsales dextrae,Z-Anatomy,Dorsal metatarsal arteries.r
 aa-metatarsales-dorsales.s,Arteriae metatarsales dorsales sinistrae,Z-Anatomy,Dorsal metatarsal arteries.l
 aa-metatarsales-plantares.d,Arteriae metatarsales plantares dextrae,Z-Anatomy,Perforating branches of plantar metatarsal arteries.r+Plantar metatarsal arteries.r
@@ -231,15 +126,8 @@ aa-perforantes.s,Arteriae perforantes sinistrae,Z-Anatomy,Perforating femoral ar
 aa-phrenicae-superiores.m,Arteriae phrenicae superiores,Z-Anatomy,Superior phrenic arteries
 aa-pudendae-externae.d,Arteriae pudendae externae dextrae,Z-Anatomy,Deep external pudendal artery.r+Superficial external pudendal artery.r
 aa-pudendae-externae.s,Arteriae pudendae externae sinistrae,Z-Anatomy,Deep external pudendal artery.l+Superficial external pudendal artery.l
-aa-sigmoideae.m,Arteriae sigmoideae,Z-Anatomy,Sigmoid arteries
-aa-temporales-profundae.d,Arteriae temporales profundae dextrae,Z-Anatomy,Anterior deep temporal artery.r+Posterior deep temporal artery.r
-aa-temporales-profundae.s,Arteriae temporales profundae sinistrae,Z-Anatomy,Anterior deep temporal artery.l+Posterior deep temporal artery.l
-arcus-palmaris-profundus.d,Arcus palmaris profundus dexter,Z-Anatomy,Deep palmar arch.r
-arcus-palmaris-profundus.s,Arcus palmaris profundus sinister,Z-Anatomy,Deep palmar arch.l
 arcus-palmaris-superficialis.d,Arcus palmaris superficialis dexter,Z-Anatomy,Superficial palmar arch.r
 arcus-palmaris-superficialis.s,Arcus palmaris superficialis sinister,Z-Anatomy,Superficial palmar arch.l
-arcus-plantaris.d,Arcus plantaris profundus dexter,Z-Anatomy,Plantar arch.r
-arcus-plantaris.s,Arcus plantaris profundus sinister,Z-Anatomy,Plantar arch.l
 arcus-venosus-dorsalis-pedis.d,Arcus venosus dorsalis pedis dexter,Z-Anatomy,Dorsal venous arch of foot.r
 arcus-venosus-dorsalis-pedis.s,Arcus venosus dorsalis pedis sinister,Z-Anatomy,Dorsal venous arch of foot.l
 arcus-venosus-palmaris-profundus.d,Arcus venosus palmaris profundus dexter,Z-Anatomy,Deep venous palmar arch.r
@@ -248,7 +136,6 @@ arcus-venosus-palmaris-superficialis.d,Arcus venosus palmaris superficialis dext
 arcus-venosus-palmaris-superficialis.s,Arcus venosus palmaris superficialis sinister,Z-Anatomy,Superficial venous palmar arch.l
 arcus-venosus-plantaris.d,Arcus venosus plantaris dexter,Z-Anatomy,Plantar venous arch.r
 arcus-venosus-plantaris.s,Arcus venosus plantaris sinister,Z-Anatomy,Plantar venous arch.l
-plexus-basilaris.m,Plexus basilaris,Z-Anatomy,Basilar venous plexus
 rete-carpale-dorsale.d,Rete carpale dorsale dextrum,Z-Anatomy,Dorsal carpal anastomosis.r
 rete-carpale-dorsale.s,Rete carpale dorsale sinistrum,Z-Anatomy,Dorsal carpal anastomosis.l
 rete-patellare.d,Rete patellare dextrum,Z-Anatomy,Patellar anastomosis.r
@@ -257,112 +144,40 @@ rete-venosum-dorsale-manus.d,Rete venosum dorsale manus dextrum,Z-Anatomy,Dorsal
 rete-venosum-dorsale-manus.s,Rete venosum dorsale manus sinistrum,Z-Anatomy,Dorsal venous network of hand.l
 rr-pontis.d,Rami ad pontem arteriae basilaris dextri,Z-Anatomy,Lateral pontine branches of basilar artery.r+Medial pontine branches of basilar artery.r
 rr-pontis.s,Rami ad pontem arteriae basilaris sinistri,Z-Anatomy,Lateral pontine branches of basilar artery.l+Medial pontine branches of basilar artery.l
-sinus-cavernosus.d,Sinus cavernosus dexter,Z-Anatomy,Cavernous sinus.r
-sinus-cavernosus.s,Sinus cavernosus sinister,Z-Anatomy,Cavernous sinus.l
-sinus-intercavernosi.m,Sinus intercavernosi,Z-Anatomy,Anterior intercavernous sinus+Posterior intercavernous sinus
 sinus-occipitalis.m,Sinus occipitalis,Z-Anatomy,Occipital sinus
-sinus-petrosus-inferior.d,Sinus petrosus inferior dexter,Z-Anatomy,Inferior petrosal sinus.r
-sinus-petrosus-inferior.s,Sinus petrosus inferior sinister,Z-Anatomy,Inferior petrosal sinus.l
-sinus-petrosus-superior.d,Sinus petrosus superior dexter,Z-Anatomy,Superior petrosal sinus.r
-sinus-petrosus-superior.s,Sinus petrosus superior sinister,Z-Anatomy,Superior petrosal sinus.l
 sinus-rectus.m,Sinus rectus,Z-Anatomy,Straight sinus
-sinus-sagittalis-inferior.m,Sinus sagittalis inferior,Z-Anatomy,Inferior sagittal sinus
-sinus-sagittalis-superior.m,Sinus sagittalis superior,Z-Anatomy,Superior sagittal sinus
-sinus-sigmoideus.d,Sinus sigmoideus dexter,Z-Anatomy,Sigmoid sinus.r
-sinus-sigmoideus.s,Sinus sigmoideus sinister,Z-Anatomy,Sigmoid sinus.l
-sinus-transversus.d,Sinus transversus dexter,Z-Anatomy,Transverse sinus.r
-sinus-transversus.s,Sinus transversus sinister,Z-Anatomy,Transverse sinus.l
-truncus-costocervicalis.d,Truncus costocervicalis dexter,Z-Anatomy,Costocervical trunk.r
-truncus-costocervicalis.s,Truncus costocervicalis sinister,Z-Anatomy,Costocervical trunk.l
-truncus-thyrocervicalis.d,Truncus thyrocervicalis dexter,Z-Anatomy,Thyrocervical trunk.r
-truncus-thyrocervicalis.s,Truncus thyrocervicalis sinister,Z-Anatomy,Thyrocervical trunk.l
-v-angularis.d,Vena angularis dextra,Z-Anatomy,Angular vein.r
-v-angularis.s,Vena angularis sinistra,Z-Anatomy,Angular vein.l
-v-auricularis-posterior.d,Vena auricularis posterior dextra,Z-Anatomy,Posterior auricular vein.r
-v-auricularis-posterior.s,Vena auricularis posterior sinistra,Z-Anatomy,Posterior auricular vein.l
-v-axillaris.d,Vena axillaris dextra,Z-Anatomy,Axillary vein.r
-v-axillaris.s,Vena axillaris sinistra,Z-Anatomy,Axillary vein.l
-v-azygos.m,Vena azygos,Z-Anatomy,Azygos vein
-v-basilica.d,Vena basilica dextra,Z-Anatomy,Basilic vein.r
-v-basilica.s,Vena basilica sinistra,Z-Anatomy,Basilic vein.l
-v-cephalica.d,Vena cephalica dextra,Z-Anatomy,Cephalic vein.r
-v-cephalica.s,Vena cephalica sinistra,Z-Anatomy,Cephalic vein.l
-v-circumflexa-scapulae.d,Vena circumflexa scapulae dextra,Z-Anatomy,Circumflex scapular vein.r
-v-circumflexa-scapulae.s,Vena circumflexa scapulae sinistra,Z-Anatomy,Circumflex scapular vein.l
 v-colica-media.m,Vena colica media,Z-Anatomy,Middle colic vein
 v-colica.d,Vena colica dextra,Z-Anatomy,Right colic vein
-v-dorsalis-profunda-penis.m,Vena dorsalis profunda penis,Z-Anatomy,Deep dorsal vein of penis
-v-epigastrica-inferior.d,Vena epigastrica inferior dextra,Z-Anatomy,Inferior epigastric vein.r
-v-epigastrica-inferior.s,Vena epigastrica inferior sinistra,Z-Anatomy,Inferior epigastric vein.l
-v-epigastrica-superficialis.d,Vena epigastrica superficialis dextra,Z-Anatomy,Superficial epigastric vein.r
-v-epigastrica-superficialis.s,Vena epigastrica superficialis sinistra,Z-Anatomy,Superficial epigastric vein.l
 v-facialis.d,Vena facialis dextra,Z-Anatomy,Common facial vein.r+Facial vein.r
 v-facialis.s,Vena facialis sinistra,Z-Anatomy,Common facial vein.l+Facial vein.l
 v-femoralis.d,Vena femoralis dextra,Z-Anatomy,Femoral vein.r
 v-femoralis.s,Vena femoralis sinistra,Z-Anatomy,Femoral vein.l
 v-gastroomentalis.d,Vena gastroomentalis dextra,Z-Anatomy,Right gastro-omental vein
 v-gastroomentalis.s,Vena gastroomentalis sinistra,Z-Anatomy,Left gastro-omental vein
-v-hemiazygos-accessoria.m,Vena hemiazygos accessoria,Z-Anatomy,Accessory hemi-azygos vein
-v-hemiazygos.m,Vena hemiazygos,Z-Anatomy,Hemi-azygos vein
-v-iliolumbalis.d,Vena iliolumbalis dextra,Z-Anatomy,Iliolumbar vein.r
-v-iliolumbalis.s,Vena iliolumbalis sinistra,Z-Anatomy,Iliolumbar vein.l
 v-intercostalis-superior.d,Vena intercostalis superior dextra,Z-Anatomy,Right superior intercostal vein
 v-intercostalis-superior.s,Vena intercostalis superior sinistra,Z-Anatomy,Left superior intercostal vein
 v-jugularis-anterior.d,Vena jugularis anterior dextra,Z-Anatomy,Anterior jugular vein.r
 v-jugularis-anterior.s,Vena jugularis anterior sinistra,Z-Anatomy,Anterior jugular vein.l
-v-jugularis-externa.d,Vena jugularis externa dextra,Z-Anatomy,External jugular vein.r
-v-jugularis-externa.s,Vena jugularis externa sinistra,Z-Anatomy,External jugular vein.l
 v-lingualis.d,Vena lingualis dextra,Z-Anatomy,Lingual vein.r
 v-lingualis.s,Vena lingualis sinistra,Z-Anatomy,Lingual vein.l
 v-lumbalis-ascendens.d,Vena lumbalis ascendens dextra,Z-Anatomy,Right ascending lumbar vein
 v-lumbalis-ascendens.s,Vena lumbalis ascendens sinistra,Z-Anatomy,Left ascending lumbar vein
-v-mediana-antebrachii.d,Vena mediana antebrachii dextra,Z-Anatomy,Median antebrachial vein.r
-v-mediana-antebrachii.s,Vena mediana antebrachii sinistra,Z-Anatomy,Median antebrachial vein.l
-v-mediana-cubiti.d,Vena mediana cubiti dextra,Z-Anatomy,Median cubital vein.r
-v-mediana-cubiti.s,Vena mediana cubiti sinistra,Z-Anatomy,Median cubital vein.l
-v-mesenterica-inferior.m,Vena mesenterica inferior,Z-Anatomy,Inferior mesenteric vein
 v-occipitalis.d,Vena occipitalis dextra,Z-Anatomy,Occipital vein.r
 v-occipitalis.s,Vena occipitalis sinistra,Z-Anatomy,Occipital vein.l
-v-ophthalmica-inferior.d,Vena ophthalmica inferior dextra,Z-Anatomy,Inferior ophthalmic vein.r
-v-ophthalmica-inferior.s,Vena ophthalmica inferior sinistra,Z-Anatomy,Inferior ophthalmic vein.l
-v-ophthalmica-superior.d,Vena ophthalmica superior dextra,Z-Anatomy,Superior ophthalmic vein.r
-v-ophthalmica-superior.s,Vena ophthalmica superior sinistra,Z-Anatomy,Superior ophthalmic vein.l
 v-phrenica-superior.d,Vena phrenica superior dextra,Z-Anatomy,Right superior phrenic vein
-v-poplitea.d,Vena poplitea dextra,Z-Anatomy,Popliteal vein.r
-v-poplitea.s,Vena poplitea sinistra,Z-Anatomy,Popliteal vein.l
 v-portae-hepatis.m,Vena portae hepatis,Z-Anatomy,Hepatic portal vein
 v-profunda-femoris.d,Vena profunda femoris dextra,Z-Anatomy,Deep femoral vein.r
 v-profunda-femoris.s,Vena profunda femoris sinistra,Z-Anatomy,Deep femoral vein.l
-v-pudenda-interna.d,Vena pudenda interna dextra,Z-Anatomy,Internal pudendal vein.r
-v-pudenda-interna.s,Vena pudenda interna sinistra,Z-Anatomy,Internal pudendal vein.l
 v-retromandibularis.d,Vena retromandibularis dextra,Z-Anatomy,Anterior division of retromandibular vein.r+Posterior division of retromandibular vein.r+Retromandibular vein.r
 v-retromandibularis.s,Vena retromandibularis sinistra,Z-Anatomy,Anterior division of retromandibular vein.l+Posterior division of retromandibular vein.l+Retromandibular vein.l
-v-saphena-magna.d,Vena saphena magna dextra,Z-Anatomy,Great saphenous vein.r
-v-saphena-magna.s,Vena saphena magna sinistra,Z-Anatomy,Great saphenous vein.l
-v-saphena-parva.d,Vena saphena parva dextra,Z-Anatomy,Small saphenous vein.r
-v-saphena-parva.s,Vena saphena parva sinistra,Z-Anatomy,Small saphenous vein.l
-v-subcostalis.d,Vena subcostalis dextra,Z-Anatomy,Right subcostal vein
-v-subcostalis.s,Vena subcostalis sinistra,Z-Anatomy,Left subcostal vein
-v-submentalis.d,Vena submentalis dextra,Z-Anatomy,Submental vein.r
-v-submentalis.s,Vena submentalis sinistra,Z-Anatomy,Submental vein.l
 v-subscapularis.d,Vena subscapularis dextra,Z-Anatomy,Subscapular vein.r
 v-subscapularis.s,Vena subscapularis sinistra,Z-Anatomy,Subscapular vein.l
-v-suprascapularis.d,Vena suprascapularis dextra,Z-Anatomy,Suprascapular vein.r
-v-suprascapularis.s,Vena suprascapularis sinistra,Z-Anatomy,Suprascapular vein.l
-v-testicularis.d,Vena testicularis dextra,Z-Anatomy,Right testicular vein
-v-testicularis.s,Vena testicularis sinistra,Z-Anatomy,Left testicular vein
 v-thoracica-lateralis.d,Vena thoracica lateralis dextra,Z-Anatomy,Lateral thoracic vein.r
 v-thoracica-lateralis.s,Vena thoracica lateralis sinistra,Z-Anatomy,Lateral thoracic vein.l
-v-thoracodorsalis.d,Vena thoracodorsalis dextra,Z-Anatomy,Thoracodorsal vein.r
-v-thoracodorsalis.s,Vena thoracodorsalis sinistra,Z-Anatomy,Thoracodorsal vein.l
 v-thyroidea-superior.d,Vena thyroidea superior dextra,Z-Anatomy,Superior thyroid vein.r
 v-thyroidea-superior.s,Vena thyroidea superior sinistra,Z-Anatomy,Superior thyroid vein.l
-v-vertebralis.d,Vena vertebralis dextra,Z-Anatomy,Vertebral vein.r
-v-vertebralis.s,Vena vertebralis sinistra,Z-Anatomy,Vertebral vein.l
 vv-brachiales.d,Venae brachiales dextrae,Z-Anatomy,Brachial veins.r
 vv-brachiales.s,Venae brachiales sinistrae,Z-Anatomy,Brachial veins.l
-vv-circumflexae-femoris-laterales.d,Venae circumflexae femoris laterales dextrae,Z-Anatomy,Lateral circumflex femoral veins.r
-vv-circumflexae-femoris-laterales.s,Venae circumflexae femoris laterales sinistrae,Z-Anatomy,Lateral circumflex femoral veins.l
 vv-circumflexae-femoris-mediales.d,Venae circumflexae femoris mediales dextrae,Z-Anatomy,Medial circumflex femoral veins.r
 vv-circumflexae-femoris-mediales.s,Venae circumflexae femoris mediales sinistrae,Z-Anatomy,Medial circumflex femoral veins.l
 vv-circumflexae-humeri.d,Venae circumflexae humeri dextrae,Z-Anatomy,Anterior circumflex humeral vein.r+Posterior circumflex humeral vein.r
@@ -375,7 +190,6 @@ vv-digitales-palmares.d,Venae digitales palmares dextrae,Z-Anatomy,Palmar digita
 vv-digitales-palmares.s,Venae digitales palmares sinistrae,Z-Anatomy,Palmar digital veins.l
 vv-digitales-plantares.d,Venae digitales plantares dextrae,Z-Anatomy,Plantar digital veins.r
 vv-digitales-plantares.s,Venae digitales plantares sinistrae,Z-Anatomy,Plantar digital veins.l
-vv-dorsales-superficiales-penis.m,Venae dorsales superficiales penis,Z-Anatomy,Superficial dorsal veins of penis
 vv-epigastricae-superiores.d,Venae epigastricae superiores dextrae,Z-Anatomy,Superior epigastric veins.r
 vv-epigastricae-superiores.s,Venae epigastricae superiores sinistrae,Z-Anatomy,Superior epigastric veins.l
 vv-fibulares.d,Venae fibulares dextrae,Z-Anatomy,Fibular veins.r
@@ -391,18 +205,12 @@ vv-intercapitulares-pedis.d,Venae intercapitulares pedis dextrae,Z-Anatomy,Inter
 vv-intercapitulares-pedis.s,Venae intercapitulares pedis sinistrae,Z-Anatomy,Intercapitular veins of foot.l
 vv-intrarenales.d,Venae intrarenales dextrae,Z-Anatomy,Intrarenal veins of right kidney
 vv-intrarenales.s,Venae intrarenales sinistrae,Z-Anatomy,Intrarenal veins of left kidney
-vv-labiales.d,Venae labiales dextrae,Z-Anatomy,Inferior labial veins.r+Superior labial vein.r
-vv-labiales.s,Venae labiales sinistrae,Z-Anatomy,Inferior labial veins.l+Superior labial vein.l
 vv-lumbales.d,Venae lumbales dextrae,Z-Anatomy,Lumbar veins.r
 vv-lumbales.s,Venae lumbales sinistrae,Z-Anatomy,Lumbar veins.l
 vv-maxillares.d,Venae maxillares dextrae,Z-Anatomy,Maxillary veins.r
 vv-maxillares.s,Venae maxillares sinistrae,Z-Anatomy,Maxillary veins.l
 vv-metatarsales-dorsales.d,Venae metatarsales dorsales dextrae,Z-Anatomy,Dorsal metatarsal veins.r
 vv-metatarsales-dorsales.s,Venae metatarsales dorsales sinistrae,Z-Anatomy,Dorsal metatarsal veins.l
-vv-metatarsales-plantares.d,Venae metatarsales plantares dextrae,Z-Anatomy,Plantar metatarsal veins.r
-vv-metatarsales-plantares.s,Venae metatarsales plantares sinistrae,Z-Anatomy,Plantar metatarsal veins.l
-vv-musculophrenicae.d,Venae musculophrenicae dextrae,Z-Anatomy,Musculophrenic veins.r
-vv-musculophrenicae.s,Venae musculophrenicae sinistrae,Z-Anatomy,Musculophrenic veins.l
 vv-perforantes.d,Venae perforantes dextrae,Z-Anatomy,Perforating veins.r
 vv-perforantes.s,Venae perforantes sinistrae,Z-Anatomy,Perforating veins.l
 vv-plantares-laterales.d,Venae plantares laterales dextrae,Z-Anatomy,Lateral plantar veins.r
@@ -411,18 +219,5 @@ vv-plantares-mediales.d,Venae plantares mediales dextrae,Z-Anatomy,Medial planta
 vv-plantares-mediales.s,Venae plantares mediales sinistrae,Z-Anatomy,Medial plantar veins.l
 vv-pudendae-externae.d,Venae pudendae externae dextrae,Z-Anatomy,External pudendal veins.r
 vv-pudendae-externae.s,Venae pudendae externae sinistrae,Z-Anatomy,External pudendal veins.l
-vv-radiales.d,Venae radiales dextrae,Z-Anatomy,Radial veins.r
-vv-radiales.s,Venae radiales sinistrae,Z-Anatomy,Radial veins.l
-vv-sacrales-laterales.d,Venae sacrales laterales dextrae,Z-Anatomy,Lateral sacral veins.r
-vv-sacrales-laterales.s,Venae sacrales laterales sinistrae,Z-Anatomy,Lateral sacral veins.l
-vv-sigmoideae.m,Venae sigmoideae,Z-Anatomy,Sigmoid veins
 vv-temporales-superficiales.d,Venae temporales superficiales dextrae,Z-Anatomy,Superficial temporal veins.r
 vv-temporales-superficiales.s,Venae temporales superficiales sinistrae,Z-Anatomy,Superficial temporal veins.l
-vv-thoracicae-internae.d,Venae thoracicae internae dextrae,Z-Anatomy,Internal thoracic veins.r
-vv-thoracicae-internae.s,Venae thoracicae internae sinistrae,Z-Anatomy,Internal thoracic veins.l
-vv-tibiales-anteriores.d,Venae tibiales anteriores dextrae,Z-Anatomy,Anterior tibial veins.r
-vv-tibiales-anteriores.s,Venae tibiales anteriores sinistrae,Z-Anatomy,Anterior tibial veins.l
-vv-tibiales-posteriores.d,Venae tibiales posteriores dextrae,Z-Anatomy,Posterior tibial veins.r
-vv-tibiales-posteriores.s,Venae tibiales posteriores sinistrae,Z-Anatomy,Posterior tibial veins.l
-vv-ulnares.d,Venae ulnares dextrae,Z-Anatomy,Ulnar veins.r
-vv-ulnares.s,Venae ulnares sinistrae,Z-Anatomy,Ulnar veins.l

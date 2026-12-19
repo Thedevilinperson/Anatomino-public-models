@@ -1,34 +1,16 @@
 id,latin,source,source_object
-m-genioglossus.d,Musculus genioglossus dexter,Z-Anatomy,Genioglossus muscle.r
-m-genioglossus.s,Musculus genioglossus sinister,Z-Anatomy,Genioglossus muscle.l
-m-hyoglossus.d,Musculus hyoglossus dexter,Z-Anatomy,Hyoglossus muscle.r
-m-hyoglossus.s,Musculus hyoglossus sinister,Z-Anatomy,Hyoglossus muscle.l
-m-levator-palpebrae-superioris.d,Musculus levator palpebrae superioris dexter,Z-Anatomy,Levator palpebrae superioris.r
-m-levator-palpebrae-superioris.s,Musculus levator palpebrae superioris sinister,Z-Anatomy,Levator palpebrae superioris.l
 m-longitudinalis-inferior.d,Musculus longitudinalis inferior dexter,made for Anatomino on the Z-Anatomy models,gemaakt: tongvolume van Z-Anatomy
 m-longitudinalis-inferior.s,Musculus longitudinalis inferior sinister,made for Anatomino on the Z-Anatomy models,gemaakt: tongvolume van Z-Anatomy
 m-longitudinalis-superior.d,Musculus longitudinalis superior dexter,made for Anatomino on the Z-Anatomy models,gemaakt: tongvolume van Z-Anatomy
 m-longitudinalis-superior.s,Musculus longitudinalis superior sinister,made for Anatomino on the Z-Anatomy models,gemaakt: tongvolume van Z-Anatomy
-m-obliquus-inferior.d,Musculus obliquus inferior dexter,Z-Anatomy,Inferior oblique muscle.r
-m-obliquus-inferior.s,Musculus obliquus inferior sinister,Z-Anatomy,Inferior oblique muscle.l
-m-obliquus-superior.d,Musculus obliquus superior dexter,Z-Anatomy,Superior oblique muscle.r
-m-obliquus-superior.s,Musculus obliquus superior sinister,Z-Anatomy,Superior oblique muscle.l
-m-palatoglossus.d,Musculus palatoglossus dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
-m-palatoglossus.s,Musculus palatoglossus sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
-m-rectus-inferior.d,Musculus rectus inferior dexter,Z-Anatomy,Inferior rectus muscle.r
-m-rectus-inferior.s,Musculus rectus inferior sinister,Z-Anatomy,Inferior rectus muscle.l
-m-rectus-lateralis.d,Musculus rectus lateralis dexter,Z-Anatomy,Lateral rectus muscle.r
-m-rectus-lateralis.s,Musculus rectus lateralis sinister,Z-Anatomy,Lateral rectus muscle.l
-m-rectus-medialis.d,Musculus rectus medialis dexter,Z-Anatomy,Medial rectus muscle.r
-m-rectus-medialis.s,Musculus rectus medialis sinister,Z-Anatomy,Medial rectus muscle.l
-m-rectus-superior.d,Musculus rectus superior dexter,Z-Anatomy,Superior rectus muscle.r
-m-rectus-superior.s,Musculus rectus superior sinister,Z-Anatomy,Superior rectus muscle.l
-m-stapedius.d,Musculus stapedius dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
-m-stapedius.s,Musculus stapedius sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
-m-styloglossus.d,Musculus styloglossus dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
-m-styloglossus.s,Musculus styloglossus sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
-m-tensor-tympani.d,Musculus tensor tympani dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
-m-tensor-tympani.s,Musculus tensor tympani sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken
+m-palatoglossus.d,Musculus palatoglossus dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
+m-palatoglossus.s,Musculus palatoglossus sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
+m-stapedius.d,Musculus stapedius dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
+m-stapedius.s,Musculus stapedius sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
+m-styloglossus.d,Musculus styloglossus dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
+m-styloglossus.s,Musculus styloglossus sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
+m-tensor-tympani.d,Musculus tensor tympani dexter,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
+m-tensor-tympani.s,Musculus tensor tympani sinister,made for Anatomino on the Z-Anatomy models,gemaakt: streng langs de ligging uit de handboeken op de tong en de gehoorbeentjes van Z-Anatomy
 m-transversus-linguae.d,Musculus transversus linguae dexter,made for Anatomino on the Z-Anatomy models,gemaakt: tongvolume van Z-Anatomy
 m-transversus-linguae.s,Musculus transversus linguae sinister,made for Anatomino on the Z-Anatomy models,gemaakt: tongvolume van Z-Anatomy
 m-verticalis-linguae.d,Musculus verticalis linguae dexter,made for Anatomino on the Z-Anatomy models,gemaakt: tongvolume van Z-Anatomy

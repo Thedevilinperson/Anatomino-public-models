@@ -23,11 +23,11 @@ by Gauthier Kervyn, Marcin Zielinski et al. They are shared under the same licen
 | --- | --- | --- |
 | `ligaments-za-male` | 313 | whole pack |
 | `ligaments-been-male` | 10 | whole pack |
-| `muscles-za-male` | 34 | whole pack |
+| `muscles-za-male` | 16 | Z-Anatomy structures only |
 | `muscles-been-male` | 4 | whole pack |
 | `tendons-za-male` | 64 | whole pack |
 | `tendons-been-male` | 60 | whole pack |
-| `vessels-bp3d-male` | 427 | Z-Anatomy structures only |
+| `vessels-bp3d-male` | 222 | Z-Anatomy structures only |
 | `nerves-bp3d-male` | 177 | Z-Anatomy structures only |
 | `nerves-been-male` | 28 | whole pack |
 | `lymph-za-male` | 172 | whole pack |

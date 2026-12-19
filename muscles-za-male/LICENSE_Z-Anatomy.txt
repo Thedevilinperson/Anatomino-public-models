@@ -4,7 +4,7 @@ https://github.com/Z-Anatomy/Models-of-human-anatomy
 Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
 https://creativecommons.org/licenses/by-sa/4.0/
 
-Anatomino uses the extraocular muscles, the levator palpebrae superioris, the genioglossus and the hyoglossus of
-Z-Anatomy, converted to triangle meshes and aligned to the skeleton of BodyParts3D. The styloglossus, palatoglossus,
-the intrinsic muscles of the tongue, the stapedius and the tensor tympani were made for Anatomino on the tongue and the
-auditory ossicles of Z-Anatomy (tools/build_kopspieren.py). The adapted models are shared under the same license.
+Anatomino made the styloglossus, the palatoglossus, the intrinsic muscles of the tongue, the stapedius and the tensor
+tympani on the tongue and the auditory ossicles of Z-Anatomy (tools/build_kopspieren.py). These models are shared
+under the same license. The extraocular muscles, the levator palpebrae superioris, the genioglossus and the
+hyoglossus come from BodyParts3D 4.3 (DBCLS, CC BY-SA 2.1 Japan), see LICENSE_BodyParts3D.txt.
