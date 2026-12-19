@@ -1,0 +1,65 @@
+id,latin,source,source_object
+aponeurosis-plantaris.d,Aponeurosis plantaris dextra,Z-Anatomy,Plantar aponeurosis.r
+aponeurosis-plantaris.s,Aponeurosis plantaris sinistra,Z-Anatomy,Plantar aponeurosis.l
+ligamentum-inguinale.d,Ligamentum inguinale dextrum,Z-Anatomy,Inguinal ligament.r
+ligamentum-inguinale.s,Ligamentum inguinale sinistrum,Z-Anatomy,Inguinal ligament.l
+ligamentum-metacarpale-transversum-superficiale.d,Ligamentum metacarpale transversum superficiale dextrum,Z-Anatomy,Superficial transverse metacarpal ligament.r
+ligamentum-metacarpale-transversum-superficiale.s,Ligamentum metacarpale transversum superficiale sinistrum,Z-Anatomy,Superficial transverse metacarpal ligament.l
+ligamentum-metatarsale-transversum-superficiale.d,Ligamentum metatarsale transversum superficiale dextrum,Z-Anatomy,Superficial transverse metatarsal ligament.r
+ligamentum-metatarsale-transversum-superficiale.s,Ligamentum metatarsale transversum superficiale sinistrum,Z-Anatomy,Superficial transverse metatarsal ligament.l
+pars-cruciformis-vaginae-fibrosae-digitorum-manus.d,Pars cruciformis vaginae fibrosae digitorum manus dextra,Z-Anatomy,Cruciform part of fibrous sheath of digit of hand.r
+pars-cruciformis-vaginae-fibrosae-digitorum-manus.s,Pars cruciformis vaginae fibrosae digitorum manus sinistra,Z-Anatomy,Cruciform part of fibrous sheath of digit of hand.l
+retinaculum-musculorum-extensorum-inferius-pedis.d,Retinaculum musculorum extensorum inferius pedis dextrum,Z-Anatomy,Inferior extensor retinaculum of ankle.r
+retinaculum-musculorum-extensorum-inferius-pedis.s,Retinaculum musculorum extensorum inferius pedis sinistrum,Z-Anatomy,Inferior extensor retinaculum of ankle.l
+retinaculum-musculorum-extensorum-manus.d,Retinaculum musculorum extensorum manus dextrum,Z-Anatomy,Extensor retinaculum of wrist.r
+retinaculum-musculorum-extensorum-manus.s,Retinaculum musculorum extensorum manus sinistrum,Z-Anatomy,Extensor retinaculum of wrist.l
+retinaculum-musculorum-extensorum-superius-pedis.d,Retinaculum musculorum extensorum superius pedis dextrum,Z-Anatomy,Superior extensor retinaculum of ankle.r
+retinaculum-musculorum-extensorum-superius-pedis.s,Retinaculum musculorum extensorum superius pedis sinistrum,Z-Anatomy,Superior extensor retinaculum of ankle.l
+retinaculum-musculorum-fibularium-inferius.d,Retinaculum musculorum fibularium inferius dextrum,Z-Anatomy,Inferior fibular retinaculum.r
+retinaculum-musculorum-fibularium-inferius.s,Retinaculum musculorum fibularium inferius sinistrum,Z-Anatomy,Inferior fibular retinaculum.l
+retinaculum-musculorum-fibularium-superius.d,Retinaculum musculorum fibularium superius dextrum,Z-Anatomy,Superior fibular retinaculum.r
+retinaculum-musculorum-fibularium-superius.s,Retinaculum musculorum fibularium superius sinistrum,Z-Anatomy,Superior fibular retinaculum.l
+retinaculum-musculorum-flexorum-manus.d,Retinaculum musculorum flexorum manus dextrum,Z-Anatomy,Flexor retinaculum of wrist.r
+retinaculum-musculorum-flexorum-manus.s,Retinaculum musculorum flexorum manus sinistrum,Z-Anatomy,Flexor retinaculum of wrist.l
+retinaculum-musculorum-flexorum-pedis.d,Retinaculum musculorum flexorum pedis dextrum,Z-Anatomy,Flexor retinaculum of ankle.r
+retinaculum-musculorum-flexorum-pedis.s,Retinaculum musculorum flexorum pedis sinistrum,Z-Anatomy,Flexor retinaculum of ankle.l
+retinaculum-patellae-laterale.d,Retinaculum patellae laterale dextrum,Z-Anatomy,Lateral patellar retinaculum.r
+retinaculum-patellae-laterale.s,Retinaculum patellae laterale sinistrum,Z-Anatomy,Lateral patellar retinaculum.l
+retinaculum-patellae-mediale.d,Retinaculum patellae mediale dextrum,Z-Anatomy,Medial patellar retinaculum.r
+retinaculum-patellae-mediale.s,Retinaculum patellae mediale sinistrum,Z-Anatomy,Medial patellar retinaculum.l
+tendines-musculi-extensoris-digitorum-longi.d,Tendines musculi extensoris digitorum longi dextri,Z-Anatomy,Tendon of extensor digitorum longus.r
+tendines-musculi-extensoris-digitorum-longi.s,Tendines musculi extensoris digitorum longi sinistri,Z-Anatomy,Tendon of extensor digitorum longus.l
+vagina-communis-tendinum-musculorum-fibularium.d,Vagina communis tendinum musculorum fibularium dextra,Z-Anatomy,Common tendon sheath of fibularis muscles.r
+vagina-communis-tendinum-musculorum-fibularium.s,Vagina communis tendinum musculorum fibularium sinistra,Z-Anatomy,Common tendon sheath of fibularis muscles.l
+vagina-communis-tendinum-musculorum-flexorum.d,Vagina communis tendinum musculorum flexorum dextra,Z-Anatomy,Common flexor tendon sheath.r
+vagina-communis-tendinum-musculorum-flexorum.s,Vagina communis tendinum musculorum flexorum sinistra,Z-Anatomy,Common flexor tendon sheath.l
+vagina-tendinis-intertubercularis.d,Vagina tendinis intertubercularis dextra,Z-Anatomy,Intertubercular tendon sheath.r
+vagina-tendinis-intertubercularis.s,Vagina tendinis intertubercularis sinistra,Z-Anatomy,Intertubercular tendon sheath.l
+vagina-tendinis-musculi-extensoris-carpi-ulnaris.d,Vagina tendinis musculi extensoris carpi ulnaris dextra,Z-Anatomy,Tendon sheath of extensor carpi ulnaris.r
+vagina-tendinis-musculi-extensoris-carpi-ulnaris.s,Vagina tendinis musculi extensoris carpi ulnaris sinistra,Z-Anatomy,Tendon sheath of extensor carpi ulnaris.l
+vagina-tendinis-musculi-extensoris-digiti-minimi.d,Vagina tendinis musculi extensoris digiti minimi dextra,Z-Anatomy,Tendon sheath of extensor digiti minimi manus.r
+vagina-tendinis-musculi-extensoris-digiti-minimi.s,Vagina tendinis musculi extensoris digiti minimi sinistra,Z-Anatomy,Tendon sheath of extensor digiti minimi manus.l
+vagina-tendinis-musculi-extensoris-hallucis-longi.d,Vagina tendinis musculi extensoris hallucis longi dextra,Z-Anatomy,Tendon sheath of extensor hallucis longus.r
+vagina-tendinis-musculi-extensoris-hallucis-longi.s,Vagina tendinis musculi extensoris hallucis longi sinistra,Z-Anatomy,Tendon sheath of extensor hallucis longus.l
+vagina-tendinis-musculi-extensoris-pollicis-longi.d,Vagina tendinis musculi extensoris pollicis longi dextra,Z-Anatomy,Tendon sheath of extensor pollicis longus.r
+vagina-tendinis-musculi-extensoris-pollicis-longi.s,Vagina tendinis musculi extensoris pollicis longi sinistra,Z-Anatomy,Tendon sheath of extensor pollicis longus.l
+vagina-tendinis-musculi-flexoris-carpi-radialis.d,Vagina tendinis musculi flexoris carpi radialis dextra,Z-Anatomy,Tendon sheath of flexor carpi radialis.r
+vagina-tendinis-musculi-flexoris-carpi-radialis.s,Vagina tendinis musculi flexoris carpi radialis sinistra,Z-Anatomy,Tendon sheath of flexor carpi radialis.l
+vagina-tendinis-musculi-flexoris-hallucis-longi.d,Vagina tendinis musculi flexoris hallucis longi dextra,Z-Anatomy,Tendon sheath of flexor hallucis longus.r
+vagina-tendinis-musculi-flexoris-hallucis-longi.s,Vagina tendinis musculi flexoris hallucis longi sinistra,Z-Anatomy,Tendon sheath of flexor hallucis longus.l
+vagina-tendinis-musculi-flexoris-pollicis-longi.d,Vagina tendinis musculi flexoris pollicis longi dextra,Z-Anatomy,Tendon sheath of flexor pollicis longus.r
+vagina-tendinis-musculi-flexoris-pollicis-longi.s,Vagina tendinis musculi flexoris pollicis longi sinistra,Z-Anatomy,Tendon sheath of flexor pollicis longus.l
+vagina-tendinis-musculi-tibialis-anterioris.d,Vagina tendinis musculi tibialis anterioris dextra,Z-Anatomy,Tendon sheath of tibialis anterior.r
+vagina-tendinis-musculi-tibialis-anterioris.s,Vagina tendinis musculi tibialis anterioris sinistra,Z-Anatomy,Tendon sheath of tibialis anterior.l
+vagina-tendinum-musculi-extensoris-digitorum-longi.d,Vagina tendinum musculi extensoris digitorum longi dextra,Z-Anatomy,Tendon sheath of extensor digitorum longus.r
+vagina-tendinum-musculi-extensoris-digitorum-longi.s,Vagina tendinum musculi extensoris digitorum longi sinistra,Z-Anatomy,Tendon sheath of extensor digitorum longus.l
+vagina-tendinum-musculi-flexoris-digitorum-longi.d,Vagina tendinum musculi flexoris digitorum longi dextra,Z-Anatomy,Tendon sheath of flexor digitorum longus.r
+vagina-tendinum-musculi-flexoris-digitorum-longi.s,Vagina tendinum musculi flexoris digitorum longi sinistra,Z-Anatomy,Tendon sheath of flexor digitorum longus.l
+vagina-tendinum-musculorum-abductoris-longi-et-extensoris-brevis-pollicis.d,Vagina tendinum musculorum abductoris longi et extensoris brevis pollicis dextra,Z-Anatomy,Tendon sheath - abd. pollicis longus - ext. pollicis brevis.r
+vagina-tendinum-musculorum-abductoris-longi-et-extensoris-brevis-pollicis.s,Vagina tendinum musculorum abductoris longi et extensoris brevis pollicis sinistra,Z-Anatomy,Tendon sheath - abd. pollicis longus - ext. pollicis brevis.l
+vagina-tendinum-musculorum-extensoris-digitorum-et-extensoris-indicis.d,Vagina tendinum musculorum extensoris digitorum et extensoris indicis dextra,Z-Anatomy,Tendon sheath of extensor digitorum and extensor indicis.r
+vagina-tendinum-musculorum-extensoris-digitorum-et-extensoris-indicis.s,Vagina tendinum musculorum extensoris digitorum et extensoris indicis sinistra,Z-Anatomy,Tendon sheath of extensor digitorum and extensor indicis.l
+vagina-tendinum-musculorum-extensorum-carpi-radialium.d,Vagina tendinum musculorum extensorum carpi radialium dextra,Z-Anatomy,Tendon sheath of extensors carpi radialis.r
+vagina-tendinum-musculorum-extensorum-carpi-radialium.s,Vagina tendinum musculorum extensorum carpi radialium sinistra,Z-Anatomy,Tendon sheath of extensors carpi radialis.l
+vaginae-synoviales-digitorum-manus.d,Vaginae synoviales digitorum manus dextrae,Z-Anatomy,Synovial sheaths of digits of hand.r
+vaginae-synoviales-digitorum-manus.s,Vaginae synoviales digitorum manus sinistrae,Z-Anatomy,Synovial sheaths of digits of hand.l

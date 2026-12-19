@@ -1,0 +1,9 @@
+Z-Anatomy - Models of human anatomy
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+
+Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Anatomino uses the zona orbicularis, the infrapatellar fat pad and the attachment areas of the patellar ligament of Z-Anatomy, converted to triangle meshes and aligned to the skeleton of BodyParts3D.
+The patellar ligament, the posterior meniscofemoral ligament and the anterior tibiotalar part of the deltoid ligament were made for Anatomino on these models and on BodyParts3D.
+The adapted and derived models are shared under the same license.

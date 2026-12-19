@@ -1,0 +1,8 @@
+Z-Anatomy - Models of human anatomy
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+
+Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Anatomino uses the bursae of the lower limb of Z-Anatomy, converted to triangle meshes and aligned to the skeleton of BodyParts3D.
+The adapted and derived models are shared under the same license.
