@@ -9,3 +9,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Aanpassingen voor Anatomino: curves omgezet naar meshes, uitgelijnd op het BodyParts3D-skelet (gelijkvormigheids-
 transformatie op 27 botten), takken van hetzelfde vat of dezelfde zenuw samengevoegd, Latijnse en Nederlandse
 benamingen toegevoegd. Afgeleide modellen vallen onder dezelfde licentie.
+
+Volgens Z-Anatomy zijn de hersenzenuwen mee gebaseerd op of aangepast van "Cranial Nerves and Foramina" door de
+University of Dundee, Centre for Anatomy and Human Identification (CAHID), gedeeld onder Creative Commons Attribution
+4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
