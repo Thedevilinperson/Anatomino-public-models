@@ -23,7 +23,6 @@ by Gauthier Kervyn, Marcin Zielinski et al. They are shared under the same licen
 | `muscles-za-male` | 16 | Z-Anatomy structures only |
 | `muscles-been-male` | 4 | whole pack |
 | `tendons-za-male` | 64 | whole pack |
-| `tendons-been-male` | 60 | whole pack |
 | `vessels-bp3d-male` | 222 | Z-Anatomy structures only |
 | `nerves-bp3d-male` | 177 | Z-Anatomy structures only |
 | `nerves-been-male` | 28 | whole pack |
