@@ -11,9 +11,6 @@ by Gauthier Kervyn, Marcin Zielinski et al. They are shared under the same licen
   with a similarity transform (scale and translation) estimated on matching bones; some packs locally refined.
 - Small branches of the same vessel or nerve merged into one structure; each mesh named with an Anatomino id
   (see `structures.csv`, with the Latin name following the Terminologia Anatomica and the original Z-Anatomy object).
-- Lymph nodes replaced by bean-shaped nodes of typical adult size at the Z-Anatomy positions; lymph vessels,
-  trunks and ducts made for Anatomino along their course (Gray's Anatomy, 1918, public domain), on the BodyParts3D
-  and Z-Anatomy models. These are included here as well.
 - Not included: structures that come from BodyParts3D (CC BY 4.0) or from the Human Reference Atlas (CC BY 4.0),
   and the Z-Anatomy kidney and inner ear (non-commercial licenses), which Anatomino does not use.
 
@@ -30,8 +27,6 @@ by Gauthier Kervyn, Marcin Zielinski et al. They are shared under the same licen
 | `vessels-bp3d-male` | 222 | Z-Anatomy structures only |
 | `nerves-bp3d-male` | 177 | Z-Anatomy structures only |
 | `nerves-been-male` | 28 | whole pack |
-| `lymph-za-male` | 172 | whole pack |
-| `lymph-za-female` | 19 | whole pack |
 
 Format: glTF 2.0 binary (`.glb`), full detail, no compression. Units: meter, y up, +z anterior, feet at y = 0.
 Each node carries the id of one structure.
