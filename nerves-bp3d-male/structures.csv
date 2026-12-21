@@ -3,20 +3,8 @@ cauda-equina.m,Cauda equina,Z-Anatomy,Cauda equina
 chorda-tympani.d,Chorda tympani dextra,Z-Anatomy,Chorda tympani.r
 chorda-tympani.s,Chorda tympani sinistra,Z-Anatomy,Chorda tympani.l
 dura-mater-spinalis.m,Dura mater spinalis,Z-Anatomy,Spinal dura
-fasciculus-posterior.d,Fasciculus posterior plexus brachialis dexter,Z-Anatomy,Posterior cord of brachial plexus.r
-fasciculus-posterior.s,Fasciculus posterior plexus brachialis sinister,Z-Anatomy,Posterior cord of brachial plexus.l
 ganglia-trunci-sympathici.d,Ganglia trunci sympathici dextra,Z-Anatomy,Ganglia of sympathetic trunk.r
 ganglia-trunci-sympathici.s,Ganglia trunci sympathici sinistra,Z-Anatomy,Ganglia of sympathetic trunk.l
-n-abducens.d,Nervus abducens dexter,Z-Anatomy,Abducens nerve (VI).r
-n-abducens.s,Nervus abducens sinister,Z-Anatomy,Abducens nerve (VI).l
-n-accessorius.d,Nervus accessorius dexter,Z-Anatomy,Accessory nerve (XI).r
-n-accessorius.s,Nervus accessorius sinister,Z-Anatomy,Accessory nerve (XI).l
-n-alveolaris-inferior.d,Nervus alveolaris inferior dexter,Z-Anatomy,Inferior alveolar nerve.r
-n-alveolaris-inferior.s,Nervus alveolaris inferior sinister,Z-Anatomy,Inferior alveolar nerve.l
-n-axillaris.d,Nervus axillaris dexter,Z-Anatomy,Axillary nerve.r+Muscular branches of axillary nerve.r
-n-axillaris.s,Nervus axillaris sinister,Z-Anatomy,Axillary nerve.l+Muscular branches of axillary nerve.l
-n-buccalis.d,Nervus buccalis dexter,Z-Anatomy,Buccal nerve.r
-n-buccalis.s,Nervus buccalis sinister,Z-Anatomy,Buccal nerve.l
 n-cochlearis.m,Nervus cochlearis,Z-Anatomy,Cochlear nerve
 n-cochlearis.s,Nervus cochlearis sinister,Z-Anatomy,Cochlear nerve.l
 n-cutaneus-antebrachii-lateralis.d,Nervus cutaneus antebrachii lateralis dexter,Z-Anatomy,Lateral antebrachial cutaneous nerve.r
@@ -31,82 +19,12 @@ n-cutaneus-brachii-lateralis-superior.d,Nervus cutaneus brachii lateralis superi
 n-cutaneus-brachii-lateralis-superior.s,Nervus cutaneus brachii lateralis superior sinister,Z-Anatomy,Superior lateral brachial cutaneous nerve.l
 n-cutaneus-brachii-medialis.d,Nervus cutaneus brachii medialis dexter,Z-Anatomy,Medial brachial cutaneous nerve.r
 n-cutaneus-brachii-medialis.s,Nervus cutaneus brachii medialis sinister,Z-Anatomy,Medial brachial cutaneous nerve.l
-n-cutaneus-dorsalis-intermedius.d,Nervus cutaneus dorsalis intermedius dexter,Z-Anatomy,Intermediate dorsal cutaneous nerve of foot.r
-n-cutaneus-dorsalis-intermedius.s,Nervus cutaneus dorsalis intermedius sinister,Z-Anatomy,Intermediate dorsal cutaneous nerve of foot.l
-n-cutaneus-dorsalis-medialis.d,Nervus cutaneus dorsalis medialis dexter,Z-Anatomy,Medial dorsal cutaneous nerve of foot.r
-n-cutaneus-dorsalis-medialis.s,Nervus cutaneus dorsalis medialis sinister,Z-Anatomy,Medial dorsal cutaneous nerve of foot.l
-n-cutaneus-femoris-lateralis.d,Nervus cutaneus femoris lateralis dexter,Z-Anatomy,Lateral femoral cutaneous nerve.r
-n-cutaneus-femoris-lateralis.s,Nervus cutaneus femoris lateralis sinister,Z-Anatomy,Lateral femoral cutaneous nerve.l
-n-cutaneus-femoris-posterior.d,Nervus cutaneus femoris posterior dexter,Z-Anatomy,Anterior root of posterior femoral cutaneous nerve.r+Posterior femoral cutaneous nerve.r+Posterior root of posterior femoral cutaneous nerve.r
-n-cutaneus-femoris-posterior.s,Nervus cutaneus femoris posterior sinister,Z-Anatomy,Anterior root of posterior femoral cutaneous nerve.l+Posterior root of posterior femoral cutaneous nerve.l+Posterior femoral cutaneous nerve.l
-n-cutaneus-surae-medialis.d,Nervus cutaneus surae medialis dexter,Z-Anatomy,Medial sural cutaneous nerve.r
-n-cutaneus-surae-medialis.s,Nervus cutaneus surae medialis sinister,Z-Anatomy,Medial sural cutaneous nerve.l
 n-dorsalis-scapulae.d,Nervus dorsalis scapulae dexter,Z-Anatomy,Dorsal scapular nerve.r
 n-dorsalis-scapulae.s,Nervus dorsalis scapulae sinister,Z-Anatomy,Dorsal scapular nerve.l
-n-facialis.d,Nervus facialis dexter,Z-Anatomy,Facial nerve (VII).r
-n-facialis.s,Nervus facialis sinister,Z-Anatomy,Facial nerve (VII).l
-n-femoralis.d,Nervus femoralis dexter,Z-Anatomy,Anterior cutaneous branches of femoral nerve.r+Femoral nerve.r
-n-femoralis.s,Nervus femoralis sinister,Z-Anatomy,Anterior cutaneous branches of femoral nerve.l+Femoral nerve.l
-n-fibularis-communis.d,Nervus fibularis communis dexter,Z-Anatomy,Common fibular nerve.r
-n-fibularis-communis.s,Nervus fibularis communis sinister,Z-Anatomy,Common fibular nerve.l
-n-fibularis-profundus.d,Nervus fibularis profundus dexter,Z-Anatomy,Deep fibular nerve.r+Muscular branches of deep fibular nerve.r
-n-fibularis-profundus.s,Nervus fibularis profundus sinister,Z-Anatomy,Deep fibular nerve.l+Muscular branches of deep fibular nerve.l
-n-fibularis-superficialis.d,Nervus fibularis superficialis dexter,Z-Anatomy,Superficial fibular nerve.r
-n-fibularis-superficialis.s,Nervus fibularis superficialis sinister,Z-Anatomy,Superficial fibular nerve.l
-n-genitofemoralis.d,Nervus genitofemoralis dexter,Z-Anatomy,Femoral branch of genitofemoral nerve.r+Genital branch of genitofemoral nerve.r+Genitofemoral nerve.r
-n-genitofemoralis.s,Nervus genitofemoralis sinister,Z-Anatomy,Femoral branch of genitofemoral nerve.l+Genital branch of genitofemoral nerve.l+Genitofemoral nerve.l
-n-glossopharyngeus.d,Nervus glossopharyngeus dexter,Z-Anatomy,Glossopharyngeal nerve (IX).r
-n-glossopharyngeus.s,Nervus glossopharyngeus sinister,Z-Anatomy,Glossopharyngeal nerve (IX).l
-n-gluteus-superior.d,Nervus gluteus superior dexter,Z-Anatomy,Superior gluteal nerve.r
-n-gluteus-superior.s,Nervus gluteus superior sinister,Z-Anatomy,Superior gluteal nerve.l
-n-hypoglossus.d,Nervus hypoglossus dexter,Z-Anatomy,Hypoglossal nerve (XII).r
-n-hypoglossus.s,Nervus hypoglossus sinister,Z-Anatomy,Hypoglossal nerve (XII).l
-n-iliohypogastricus.d,Nervus iliohypogastricus dexter,Z-Anatomy,Iliohypogastric nerve.r
-n-iliohypogastricus.s,Nervus iliohypogastricus sinister,Z-Anatomy,Iliohypogastric nerve.l
-n-ilioinguinalis.d,Nervus ilioinguinalis dexter,Z-Anatomy,Ilio-inguinal nerve.r
-n-ilioinguinalis.s,Nervus ilioinguinalis sinister,Z-Anatomy,Ilio-inguinal nerve.l
-n-interosseus-antebrachii-anterior.d,Nervus interosseus antebrachii anterior dexter,Z-Anatomy,Anterior interosseous nerve of forearm.r
-n-interosseus-antebrachii-anterior.s,Nervus interosseus antebrachii anterior sinister,Z-Anatomy,Anterior interosseous nerve of forearm.l
-n-interosseus-antebrachii-posterior.d,Nervus interosseus antebrachii posterior dexter,Z-Anatomy,Posterior interosseous nerve of forearm.r
-n-interosseus-antebrachii-posterior.s,Nervus interosseus antebrachii posterior sinister,Z-Anatomy,Posterior interosseous nerve of forearm.l
-n-ischiadicus.d,Nervus ischiadicus dexter,Z-Anatomy,Sciatic nerve.r
-n-ischiadicus.s,Nervus ischiadicus sinister,Z-Anatomy,Sciatic nerve.l
-n-lingualis.d,Nervus lingualis dexter,Z-Anatomy,Lingual nerve.r
-n-lingualis.s,Nervus lingualis sinister,Z-Anatomy,Lingual nerve.l
-n-mandibularis.d,Nervus mandibularis dexter,Z-Anatomy,Anterior division of mandibular nerve.r+Posterior division of mandibular nerve.r
-n-mandibularis.s,Nervus mandibularis sinister,Z-Anatomy,Anterior division of mandibular nerve.l+Posterior division of mandibular nerve.l
-n-maxillaris.d,Nervus maxillaris dexter,Z-Anatomy,Maxillary nerve.r+Meningeal branch of maxillary nerve.r
-n-maxillaris.s,Nervus maxillaris sinister,Z-Anatomy,Maxillary nerve.l+Meningeal branch of maxillary nerve.l
-n-medianus.d,Nervus medianus dexter,Z-Anatomy,(Communicating branch of median nerve with ulnar nerve).r+Median nerve.r+Muscular branches of median nerve.r+Palmar branch of median nerve.r
-n-medianus.s,Nervus medianus sinister,Z-Anatomy,(Communicating branch of median nerve with ulnar nerve).l+Median nerve.l+Muscular branches of median nerve.l+Palmar branch of median nerve.l
-n-mentalis.d,Nervus mentalis dexter,Z-Anatomy,Mental nerve.r
-n-mentalis.s,Nervus mentalis sinister,Z-Anatomy,Mental nerve.l
-n-musculocutaneus.d,Nervus musculocutaneus dexter,Z-Anatomy,Musculocutaneous nerve.r
-n-musculocutaneus.s,Nervus musculocutaneus sinister,Z-Anatomy,Musculocutaneous nerve.l
-n-mylohyoideus.d,Nervus mylohyoideus dexter,Z-Anatomy,Nerve to mylohyoid muscle.r
-n-mylohyoideus.s,Nervus mylohyoideus sinister,Z-Anatomy,Nerve to mylohyoid muscle.l
-n-obturatorius.d,Nervus obturatorius dexter,Z-Anatomy,Anterior branch of obturator nerve.r+Obturator nerve.r+Posterior branch of obturator nerve.r
-n-obturatorius.s,Nervus obturatorius sinister,Z-Anatomy,Anterior branch of obturator nerve.l+Obturator nerve.l+Posterior branch of obturator nerve.l
-n-oculomotorius.d,Nervus oculomotorius dexter,Z-Anatomy,Oculomotor nerve (III).r
-n-oculomotorius.s,Nervus oculomotorius sinister,Z-Anatomy,Oculomotor nerve (III).l
-n-olfactorius.d,Nervus olfactorius dexter,Z-Anatomy,Olfactory nerve (I).r
-n-olfactorius.s,Nervus olfactorius sinister,Z-Anatomy,Olfactory nerve (I).l
-n-ophthalmicus.d,Nervus ophthalmicus dexter,Z-Anatomy,Ophthalmic nerve.r
-n-ophthalmicus.s,Nervus ophthalmicus sinister,Z-Anatomy,Ophthalmic nerve.l
 n-pectoralis-lateralis.d,Nervus pectoralis lateralis dexter,Z-Anatomy,Lateral pectoral nerve.r
 n-pectoralis-lateralis.s,Nervus pectoralis lateralis sinister,Z-Anatomy,Lateral pectoral nerve.l
 n-pectoralis-medialis.d,Nervus pectoralis medialis dexter,Z-Anatomy,Medial pectoral nerve.r
 n-pectoralis-medialis.s,Nervus pectoralis medialis sinister,Z-Anatomy,Medial pectoral nerve.l
-n-plantaris-lateralis.d,Nervus plantaris lateralis dexter,Z-Anatomy,Lateral plantar nerve.r
-n-plantaris-lateralis.s,Nervus plantaris lateralis sinister,Z-Anatomy,Lateral plantar nerve.l
-n-plantaris-medialis.d,Nervus plantaris medialis dexter,Z-Anatomy,Medial plantar nerve.r
-n-plantaris-medialis.s,Nervus plantaris medialis sinister,Z-Anatomy,Medial plantar nerve.l
-n-pudendus.d,Nervus pudendus dexter,Z-Anatomy,Pudendal nerve.r
-n-pudendus.s,Nervus pudendus sinister,Z-Anatomy,Pudendal nerve.l
-n-radialis.d,Nervus radialis dexter,Z-Anatomy,Muscular branches of radial nerve.r+Radial nerve.r
-n-radialis.s,Nervus radialis sinister,Z-Anatomy,Muscular branches of radial nerve.l+Radial nerve.l
-n-saphenus.d,Nervus saphenus dexter,Z-Anatomy,Infrapatellar branch of saphenous nerve.r+Medial crural cutaneous branches of saphenous nerve.r+Saphenous nerve.r
-n-saphenus.s,Nervus saphenus sinister,Z-Anatomy,Infrapatellar branch of saphenous nerve.l+Medial crural cutaneous branches of saphenous nerve.l+Saphenous nerve.l
 n-subclavius.d,Nervus subclavius dexter,Z-Anatomy,Subclavian nerve.r
 n-subclavius.s,Nervus subclavius sinister,Z-Anatomy,Subclavian nerve.l
 n-subscapularis-inferior.d,Nervus subscapularis inferior dexter,Z-Anatomy,Inferior subscapular nerve.r
@@ -115,64 +33,13 @@ n-subscapularis-superior.d,Nervus subscapularis superior dexter,Z-Anatomy,Superi
 n-subscapularis-superior.s,Nervus subscapularis superior sinister,Z-Anatomy,Superior subscapular nerve.l
 n-suprascapularis.d,Nervus suprascapularis dexter,Z-Anatomy,Suprascapular nerve.r
 n-suprascapularis.s,Nervus suprascapularis sinister,Z-Anatomy,Suprascapular nerve.l
-n-suralis.d,Nervus suralis dexter,Z-Anatomy,Sural communicating branch of common fibular nerve.r+Sural nerve.r
-n-suralis.s,Nervus suralis sinister,Z-Anatomy,Sural communicating branch of common fibular nerve.l+Sural nerve.l
 n-thoracicus-longus.d,Nervus thoracicus longus dexter,Z-Anatomy,Long thoracic nerve.r
 n-thoracicus-longus.s,Nervus thoracicus longus sinister,Z-Anatomy,Long thoracic nerve.l
 n-thoracodorsalis.d,Nervus thoracodorsalis dexter,Z-Anatomy,Thoracodorsal nerve.r
 n-thoracodorsalis.s,Nervus thoracodorsalis sinister,Z-Anatomy,Thoracodorsal nerve.l
-n-tibialis.d,Nervus tibialis dexter,Z-Anatomy,Tibial nerve.r
-n-tibialis.s,Nervus tibialis sinister,Z-Anatomy,Tibial nerve.l
-n-trigeminus.d,Nervus trigeminus dexter,Z-Anatomy,Motor root of trigeminal nerve.r+Sensory root of trigeminal nerve.r+Trigeminal nerve (V).r
-n-trigeminus.s,Nervus trigeminus sinister,Z-Anatomy,Motor root of trigeminal nerve.l+Sensory root of trigeminal nerve.l+Trigeminal nerve (V).l
-n-trochlearis.d,Nervus trochlearis dexter,Z-Anatomy,Trochlear nerve (IV).r
-n-trochlearis.s,Nervus trochlearis sinister,Z-Anatomy,Trochlear nerve (IV).l
-n-ulnaris.d,Nervus ulnaris dexter,Z-Anatomy,Muscular branches of ulnar nerve.r+Palmar branch of ulnar nerve.r+Ulnar nerve.r
-n-ulnaris.s,Nervus ulnaris sinister,Z-Anatomy,Muscular branches of ulnar nerve.l+Palmar branch of ulnar nerve.l+Ulnar nerve.l
-n-vagus.d,Nervus vagus dexter,Z-Anatomy,Vagus nerve (X).r
-n-vagus.s,Nervus vagus sinister,Z-Anatomy,Vagus nerve (X).l
 n-vestibularis.d,Nervus vestibularis dexter,Z-Anatomy,Vestibular nerve.r
 n-vestibularis.s,Nervus vestibularis sinister,Z-Anatomy,Vestibular nerve.l
-n-vestibulocochlearis.d,Nervus vestibulocochlearis dexter,Z-Anatomy,Vestibulocochlear nerve (VIII).r
-n-vestibulocochlearis.s,Nervus vestibulocochlearis sinister,Z-Anatomy,Vestibulocochlear nerve (VIII).l
-nn-digitales-dorsales-pedis.d,Nervi digitales dorsales pedis dextri,Z-Anatomy,Dorsal digital branches of deep fibular nerve.r+Dorsal digital branches of superficial fibular nerve.r
-nn-digitales-dorsales-pedis.s,Nervi digitales dorsales pedis sinistri,Z-Anatomy,Dorsal digital branches of deep fibular nerve.l+Dorsal digital branches of superficial fibular nerve.l
-nn-digitales-plantares.d,Nervi digitales plantares dextri,Z-Anatomy,Common plantar digital branches of lateral plantar nerve.r+Proper plantar digital branches of lateral plantar nerve.r+Proper plantar digital branches of medial plantar nerve.r
-nn-digitales-plantares.m,Nervi digitales plantares,Z-Anatomy,Common plantar digital branches of medial plantar nerve
-nn-digitales-plantares.s,Nervi digitales plantares sinistri,Z-Anatomy,Common plantar digital branches of lateral plantar nerve.l+Common plantar digital branches of medial plantar nerve.l+Proper plantar digital branches of lateral plantar nerve.l+Proper plantar digital branches of medial plantar nerve.l
-nn-intercostales.d,Nervi intercostales dextri,Z-Anatomy,Intercostal nerves.r
-nn-intercostales.s,Nervi intercostales sinistri,Z-Anatomy,Intercostal nerves.l
-r-dorsalis-ulnaris.d,Ramus dorsalis nervi ulnaris dexter,Z-Anatomy,Dorsal branch of ulnar nerve.r
-r-dorsalis-ulnaris.s,Ramus dorsalis nervi ulnaris sinister,Z-Anatomy,Dorsal branch of ulnar nerve.l
-r-profundus-radialis.d,Ramus profundus nervi radialis dexter,Z-Anatomy,Deep branch of radial nerve.r
-r-profundus-radialis.s,Ramus profundus nervi radialis sinister,Z-Anatomy,Deep branch of radial nerve.l
-r-profundus-ulnaris.d,Ramus profundus nervi ulnaris dexter,Z-Anatomy,Deep branch of ulnar nerve.r
-r-profundus-ulnaris.s,Ramus profundus nervi ulnaris sinister,Z-Anatomy,Deep branch of ulnar nerve.l
-r-superficialis-radialis.d,Ramus superficialis nervi radialis dexter,Z-Anatomy,Superficial branch of radial nerve.r
-r-superficialis-radialis.s,Ramus superficialis nervi radialis sinister,Z-Anatomy,Superficial branch of radial nerve.l
-r-superficialis-ulnaris.d,Ramus superficialis nervi ulnaris dexter,Z-Anatomy,Superficial branch of ulnar nerve.r
-r-superficialis-ulnaris.s,Ramus superficialis nervi ulnaris sinister,Z-Anatomy,Superficial branch of ulnar nerve.l
-radices-plexus-brachialis.d,Radices plexus brachialis dextrae,Z-Anatomy,Roots of brachial plexus.r
-radices-plexus-brachialis.s,Radices plexus brachialis sinistrae,Z-Anatomy,Roots of brachial plexus.l
 radix-anterior.d,Radix anterior nervi spinalis dextra,Z-Anatomy,Anterior root of spinal nerve.r
 radix-anterior.s,Radix anterior nervi spinalis sinistra,Z-Anatomy,Anterior root of spinal nerve.l
 radix-posterior.d,Radix posterior nervi spinalis dextra,Z-Anatomy,Posterior root of spinal nerve.r
 radix-posterior.s,Radix posterior nervi spinalis sinistra,Z-Anatomy,Posterior root of spinal nerve.l
-rr-digitales-dorsales-radialis.d,Nervi digitales dorsales nervi radialis dextri,Z-Anatomy,Dorsal digital branches of radial nerve.r
-rr-digitales-dorsales-radialis.s,Nervi digitales dorsales nervi radialis sinistri,Z-Anatomy,Dorsal digital branches of radial nerve.l
-rr-digitales-dorsales-ulnaris.d,Nervi digitales dorsales nervi ulnaris dextri,Z-Anatomy,Dorsal digital branches of ulnar nerve.r
-rr-digitales-dorsales-ulnaris.s,Nervi digitales dorsales nervi ulnaris sinistri,Z-Anatomy,Dorsal digital branches of ulnar nerve.l
-rr-digitales-palmares-communes-mediani.d,Nervi digitales palmares communes nervi mediani dextri,Z-Anatomy,Common palmar digital branches of median nerve.r
-rr-digitales-palmares-communes-mediani.s,Nervi digitales palmares communes nervi mediani sinistri,Z-Anatomy,Common palmar digital branches of median nerve.l
-rr-digitales-palmares-proprii-mediani.d,Nervi digitales palmares proprii nervi mediani dextri,Z-Anatomy,Proper palmar digital branches of median nerve.r
-rr-digitales-palmares-proprii-mediani.s,Nervi digitales palmares proprii nervi mediani sinistri,Z-Anatomy,Proper palmar digital branches of median nerve.l
-rr-digitales-ulnaris.d,Nervi digitales palmares nervi ulnaris dextri,Z-Anatomy,Common palmar digital branches of ulnar nerve.r+Proper palmar digital branches of ulnar nerve.r
-rr-digitales-ulnaris.s,Nervi digitales palmares nervi ulnaris sinistri,Z-Anatomy,Common palmar digital branches of ulnar nerve.l+Proper palmar digital branches of ulnar nerve.l
-truncus-inferior.d,Truncus inferior plexus brachialis dexter,Z-Anatomy,Inferior trunk of brachial plexus.r
-truncus-inferior.s,Truncus inferior plexus brachialis sinister,Z-Anatomy,Inferior trunk of brachial plexus.l
-truncus-medius.d,Truncus medius plexus brachialis dexter,Z-Anatomy,Middle trunk of brachial plexus.r
-truncus-medius.s,Truncus medius plexus brachialis sinister,Z-Anatomy,Middle trunk of brachial plexus.l
-truncus-superior.d,Truncus superior plexus brachialis dexter,Z-Anatomy,Superior trunk of brachial plexus.r
-truncus-superior.s,Truncus superior plexus brachialis sinister,Z-Anatomy,Superior trunk of brachial plexus.l
-truncus-sympathicus.d,Truncus sympathicus dexter,Z-Anatomy,Sympathetic trunk.r
-truncus-sympathicus.s,Truncus sympathicus sinister,Z-Anatomy,Sympathetic trunk.l
