@@ -23,8 +23,6 @@ by Gauthier Kervyn, Marcin Zielinski et al. They are shared under the same licen
 | `muscles-been-male` | 4 | whole pack |
 | `tendons-za-male` | 64 | whole pack |
 | `vessels-bp3d-male` | 222 | Z-Anatomy structures only |
-| `nerves-bp3d-male` | 44 | Z-Anatomy structures only |
-| `nerves-been-male` | 16 | whole pack |
 
 Format: glTF 2.0 binary (`.glb`), full detail, no compression. Units: meter, y up, +z anterior, feet at y = 0.
 Each node carries the id of one structure.
