@@ -1,9 +1,0 @@
-Z-Anatomy - Models of human anatomy
-https://github.com/Z-Anatomy/Models-of-human-anatomy
-
-Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
-https://creativecommons.org/licenses/by-sa/4.0/
-
-Anatomino uses the ligaments, retinacula, aponeuroses and tendon sheaths of Z-Anatomy, converted to triangle meshes and
-aligned to the skeleton of BodyParts3D. Latin and translated names from TA2.csv in the same repository
-(Terminologia Anatomica, 2nd edition). The adapted models are shared under the same license.

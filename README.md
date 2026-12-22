@@ -18,8 +18,7 @@ by Gauthier Kervyn, Marcin Zielinski et al. They are shared under the same licen
 
 | Pack | Structures | Scope |
 | --- | --- | --- |
-| `ligaments-za-male` | 313 | whole pack |
-| `ligaments-been-male` | 10 | whole pack |
+| `ligaments-been-male` | 2 | whole pack |
 | `muscles-been-male` | 4 | whole pack |
 | `tendons-za-male` | 64 | whole pack |
 | `vessels-bp3d-male` | 222 | Z-Anatomy structures only |
